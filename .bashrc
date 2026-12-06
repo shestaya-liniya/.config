@@ -29,16 +29,17 @@ alias tdir='~/.config/tmux/scripts/create-session-from-dir'
 alias trestore='~/.config/tmux/plugins/resurrect/scripts/restore.sh'
 
 # Colorize man pages
-export LESS_TERMCAP_mb=$'\e[1;31m'
-export LESS_TERMCAP_md=$'\e[1;36m'
-export LESS_TERMCAP_me=$'\e[0m'
-export LESS_TERMCAP_so=$'\e[1;40;33m'
-export LESS_TERMCAP_se=$'\e[0m'
-export LESS_TERMCAP_us=$'\e[1;32m'
-export LESS_TERMCAP_ue=$'\e[0m'
+#export LESS_TERMCAP_mb=$'\e[1;31m'
+#export LESS_TERMCAP_md=$'\e[1;36m'
+#export LESS_TERMCAP_me=$'\e[0m'
+#export LESS_TERMCAP_so=$'\e[1;40;33m'
+#export LESS_TERMCAP_se=$'\e[0m'
+#export LESS_TERMCAP_us=$'\e[1;32m'
+#export LESS_TERMCAP_ue=$'\e[0m'
 
 # PATH
 PATH="${PATH}:/opt/homebrew/bin"
+PATH="${PATH}:${HOME}/.local/bin"
 export PATH
 
 export MANPATH="/opt/homebrew/share/man:${MANPATH}"

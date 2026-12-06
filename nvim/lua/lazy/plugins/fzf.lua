@@ -13,7 +13,7 @@ return {
 		local Fzf = require("fzf-lua")
 
 		vim.keymap.set("n", "<leader>ff", function() Fzf.files() end)
-		vim.keymap.set("n", "<leader>fs", function() Fzf.live_grep() end)
+		vim.keymap.set("n", "<leader>fg", function() Fzf.live_grep() end)
 		vim.keymap.set("n", "<leader>fo", function() Fzf.oldfiles() end)
 		vim.keymap.set("n", "<leader>fb", function() Fzf.buffers() end)
 

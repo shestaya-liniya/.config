@@ -47,6 +47,15 @@ return {
 					vim.lsp.completion.enable(true, client.id, ev.buf, { autotrigger = true })
 					vim.keymap.set("i", "<C-space>", vim.lsp.completion.get, { desc = "trigger autocompletion" })
 				end
+
+				-- html tag linked editing
+				if client and client:supports_method('textDocument/linkedEditingRange') then
+					vim.lsp.linked_editing_range.enable(true, {
+						client_id = client.id
+					})
+				end
+
+
 				--[[
 				-- Auto-format ("lint") on save.
 				-- Usually not needed if server supports "textDocument/willSaveWaitUntil".

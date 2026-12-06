@@ -1,8 +1,7 @@
 local opt = vim.opt
 
-vim.cmd.colorscheme("retrobox")
-vim.cmd.syntax("on")
-
+vim.cmd.syntax("off")
+vim.cmd.colorscheme("quiet")
 vim.cmd.packadd("nohlsearch")
 
 -- OPTIONS
@@ -14,7 +13,6 @@ opt.tabstop = 4
 opt.softtabstop = 4
 opt.shiftwidth = 4
 opt.indentexpr = ""
---opt.smartindent = true
 opt.autoindent = true
 
 opt.wrap = false
@@ -36,15 +34,12 @@ opt.ignorecase = true
 vim.o.exrc = true
 
 -- VISUAL
-opt.list = true
-opt.listchars = {
-	tab = "| ",
-	leadmultispace = "| ",
-	space = "·",
-}
-
 vim.api.nvim_set_hl(0, "Normal", {
-	bg = "#282828",
+	bg = "none",
+})
+vim.api.nvim_set_hl(0, "StatusLine", {
+    ctermfg = 8,
+    ctermbg = 15,
 })
 
 opt.statuscolumn = "%=%l  " -- line number and two spaces after as margin
