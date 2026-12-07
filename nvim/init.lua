@@ -1,4 +1,5 @@
 require("options")
 require("remaps")
 require("macros")
+require("autocommands")
 require("lazy.init")
