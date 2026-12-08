@@ -1,0 +1,16 @@
+#!/bin/bash
+
+DIR=$1
+
+if [[ -z $DIR ]]; then
+	echo "Directory should be provided"
+	exit 1
+fi
+
+if ! [[ -d $DIR ]]; then
+	echo "Directory does not exist"
+	exit 1
+fi
+
+tmux new -d -c "$DIR" -s "$DIR"
+tmux switch-client -t "$DIR"

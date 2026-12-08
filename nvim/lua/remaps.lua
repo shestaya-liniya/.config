@@ -19,6 +19,3 @@ vim.keymap.set("n", "<leader>l", function()
 end, { desc = "Lint" })
 
 vim.keymap.set("n", "<leader>a", vim.lsp.buf.code_action)
-
--- exit terminal insert mode
-vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]])
