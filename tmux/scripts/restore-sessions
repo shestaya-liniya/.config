@@ -1,0 +1,7 @@
+#!/bin/bash
+
+DIRS=(~/.config ~/Desktop/prog/dev ~/Desktop/prog/exercices)
+
+for DIR  in "${DIRS[@]}"; do
+	~/.config/tmux/scripts/create-session-from-dir "$DIR"
+done

@@ -26,7 +26,7 @@ alias gu='git pull' # gu = git update
 
 # Scripts
 alias tdir='~/.config/tmux/scripts/create-session-from-dir'
-alias trestore='~/.config/tmux/plugins/resurrect/scripts/restore.sh'
+alias trestore='~/.config/tmux/scripts/restore-sessions'
 
 # Colorize man pages
 #export LESS_TERMCAP_mb=$'\e[1;31m'
