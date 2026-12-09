@@ -1,5 +1,6 @@
 local M = {}
 
+-- create html tag
 M.html_tag = function()
     vim.cmd([[ normal! bi<lywea></pa>F> ]])
 	vim.cmd("startinsert")

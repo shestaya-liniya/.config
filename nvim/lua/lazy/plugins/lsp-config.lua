@@ -13,7 +13,7 @@ return {
 
 		-- CONFIGS
 
-		-- html config
+		-- html
 		local capabilities = vim.lsp.protocol.make_client_capabilities()
 		capabilities.textDocument.completion.completionItem.snippetSupport = true
 
@@ -23,7 +23,7 @@ return {
 			capabilities = capabilities
 		})
 
-		-- lua config
+		-- lua
 
 		-- supress warning
 		vim.lsp.config("lua_ls", {

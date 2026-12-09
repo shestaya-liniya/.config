@@ -1,7 +1,5 @@
 local opt = vim.opt
 
-vim.cmd.colorscheme("quiet")
-
 -- OPTIONS
 opt.tabstop = 4
 opt.softtabstop = 4
@@ -31,11 +29,6 @@ vim.cmd.packadd("nohlsearch")
 
 vim.api.nvim_set_hl(0, "Normal", {
 	bg = "none",
-})
-
-vim.api.nvim_set_hl(0, "StatusLine", {
-    ctermfg = 8,
-    ctermbg = 15,
 })
 
 opt.statuscolumn = "%=%l  " -- line number and two spaces after as margin
