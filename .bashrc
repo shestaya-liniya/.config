@@ -1,3 +1,12 @@
+# PATH
+PATH="${PATH}:/opt/homebrew/bin"
+PATH="${PATH}:${HOME}/.local/bin"
+export PATH
+
+export MANPATH="/opt/homebrew/share/man:${MANPATH}"
+
+eval "$(fzf --bash)"
+
 # ALIASES
 
 # General
@@ -24,9 +33,26 @@ alias gs='git status'
 alias gt='git tag'
 alias gu='git pull' # gu = git update
 
-# Scripts
+# SCRIPTS
 alias tdir='~/.config/tmux/scripts/create-session-from-dir'
 alias trestore='~/.config/tmux/scripts/restore-sessions'
+
+djvu_to_pdf() {
+	if [ ! -e "$1" ]; then
+		echo "No file found"
+		return 1
+	fi
+
+	if [[ "$1" != *.djvu ]]; then
+		echo "No .djvu file found"
+		return 1
+	fi
+
+	local inp="$1"
+    local out="${inp%.djvu}.pdf"
+
+    ddjvu -format=pdf "$inp" "$out"
+}
 
 # Colorize man pages
 #export LESS_TERMCAP_mb=$'\e[1;31m'
@@ -37,11 +63,3 @@ alias trestore='~/.config/tmux/scripts/restore-sessions'
 #export LESS_TERMCAP_us=$'\e[1;32m'
 #export LESS_TERMCAP_ue=$'\e[0m'
 
-# PATH
-PATH="${PATH}:/opt/homebrew/bin"
-PATH="${PATH}:${HOME}/.local/bin"
-export PATH
-
-export MANPATH="/opt/homebrew/share/man:${MANPATH}"
-
-eval "$(fzf --bash)"

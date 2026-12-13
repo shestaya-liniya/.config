@@ -25,11 +25,7 @@ opt.relativenumber = true
 opt.number = true
 opt.termguicolors = true
 
-vim.cmd.packadd("nohlsearch")
-
-vim.api.nvim_set_hl(0, "Normal", {
-	bg = "none",
-})
+-- vim.cmd.packadd("nohlsearch")
 
 opt.statuscolumn = "%=%l  " -- line number and two spaces after as margin
 opt.guicursor = "a:block"
