@@ -1,7 +1,7 @@
 {
-  "fzf-lua": { "branch": "main", "commit": "ab9617d6f61075aec53d648416d61aa9c0b1f8cf" },
+  "fzf-lua": { "branch": "main", "commit": "eabc3960f3b6748f4d799ab7d5774538b5150f4c" },
   "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
-  "nvim-lspconfig": { "branch": "master", "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731" },
-  "nvim-treesitter": { "branch": "main", "commit": "a7250f678e38943f12cd72c6d962ad564626c0aa" },
+  "nvim-lspconfig": { "branch": "master", "commit": "f196f193519c804a86a0bf84d31663c3e80f6625" },
+  "nvim-treesitter": { "branch": "main", "commit": "194492ac65136f5ad94e1815624cc8c2c59851c1" },
   "vim-unimpaired": { "branch": "master", "commit": "db65482581a28e4ccf355be297f1864a4e66985c" }
 }

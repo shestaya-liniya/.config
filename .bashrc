@@ -3,8 +3,16 @@ PATH="${PATH}:/opt/homebrew/bin"
 PATH="${PATH}:${HOME}/.local/bin"
 export PATH
 
+# Brew
 export MANPATH="/opt/homebrew/share/man:${MANPATH}"
+export bb="/opt/homebrew/bin"
+export b="/opt/homebrew"
 
+brewman() {
+	man -M "$MANPATH" "$1"
+}
+
+# PLUGINS
 eval "$(fzf --bash)"
 
 # ALIASES
@@ -53,6 +61,7 @@ djvu_to_pdf() {
 
     ddjvu -format=pdf "$inp" "$out"
 }
+
 
 # Colorize man pages
 #export LESS_TERMCAP_mb=$'\e[1;31m'

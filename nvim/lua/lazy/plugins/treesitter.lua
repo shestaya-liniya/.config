@@ -13,7 +13,8 @@ return {
 			"javascript",
 			"tsx",
 			"html",
-			"css"
+			"css",
+			"php"
 		}
 
 		Ts.install(langs)

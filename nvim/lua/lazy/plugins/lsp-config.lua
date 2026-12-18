@@ -8,7 +8,8 @@ return {
 			"lua_ls",
 			"cssls",
 			"eslint",
-			"html"
+			"html",
+			"phpantom_lsp"
 		}
 
 		-- CONFIGS
@@ -18,8 +19,8 @@ return {
 		capabilities.textDocument.completion.completionItem.snippetSupport = true
 
 		vim.lsp.config("html", {
-			--filetypes = { "html", "javascriptreact", "typescriptreact" },
-			filetypes = { "html" },
+			filetypes = { "html", "javascriptreact", "typescriptreact", "php" },
+			--filetypes = { "html" },
 			capabilities = capabilities
 		})
 

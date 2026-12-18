@@ -22,7 +22,7 @@ vim.keymap.set("i", "<C-p>", "<Up>")
 vim.keymap.set("i", "<C-n>", "<Down>")
 
 -- LSP
-vim.keymap.set("n", "<leader>ld", vim.lsp.buf.definition)
-vim.keymap.set("n", "<leader>lD", vim.lsp.buf.declaration)
+vim.keymap.set("n", "gd", vim.lsp.buf.definition)
+vim.keymap.set("n", "gD", vim.lsp.buf.declaration)
 vim.keymap.set("n", "<leader>la", vim.lsp.buf.code_action)
 vim.keymap.set("n", "<leader>lr", vim.lsp.buf.rename)
