@@ -1,6 +1,2 @@
 require("options")
 require("remaps")
-require("macros")
-require("usercommands")
-require("templates")
-require("lazy.init")

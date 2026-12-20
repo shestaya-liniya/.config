@@ -1,3 +1,5 @@
+#set -o vi
+
 # PATH
 PATH="${PATH}:/opt/homebrew/bin"
 PATH="${PATH}:${HOME}/.local/bin"

@@ -1,0 +1,41 @@
+--local function contains(array, value)
+--    for _, v in ipairs(array) do
+--        if v == value then
+--            return true
+--        end
+--    end
+--
+--    return false
+--end
+--
+--local function html_tag(tag)
+--	vim.snippet.expand("<" .. tag .. ">\n\t$0\n</".. tag .. ">")
+--end
+--
+--
+--local function php_tag()
+--	vim.snippet.expand("<?php\n\t$0\n?>")
+--end
+--local function expand_snippet()
+--	local prefix = vim.fn.expand("<cword>")
+--	local filetype = vim.bo.filetype
+--
+--	if prefix == "php" then
+--		vim.cmd("normal! xx")
+--		php_tag()
+--
+--	elseif prefix == "t" then
+--		vim.snippet.expand(vim.bo.commentstring .. " TODO")
+--
+--	elseif contains({"html", "php"}, filetype) then
+--		html_tag(prefix)
+--
+--	else
+--		print("No snippet found")
+--		html_tag(prefix)
+--	end
+--end
+--
+--vim.keymap.set("n", "<C-k>", function()
+--    expand_snippet()
+--end, { silent = true })
