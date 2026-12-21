@@ -4,8 +4,12 @@ return {
 	version = "v2.5", -- Replace <CurrentMajor> by the latest released major (first number of latest release)
 	-- install jsregexp (optional!).
 	build = "make install_jsregexp",
+	dependencies = {
+		"rafamadriz/friendly-snippets"
+	},
 	config = function()
 		local ls = require("luasnip")
+		require("luasnip.loaders.from_vscode").lazy_load()
 
 		vim.keymap.set({"i"}, "<C-K>", function() ls.expand() end, {silent = true})
 
@@ -21,7 +25,6 @@ return {
 		ls.add_snippets(
 			"all", {
 				ls.parser.parse_snippet("php", "<?php\n\t$0\n?>"),
-				ls.parser.parse_snippet("<", "<$1>\n\t$0\n</$1>"),
 				ls.parser.parse_snippet("f", "$LINE_COMMENT FIX"),
 			}
 		)

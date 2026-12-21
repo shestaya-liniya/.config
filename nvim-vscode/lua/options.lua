@@ -1,9 +1,11 @@
 local opt = vim.opt
 
+-- disable predefined indentation rules
+vim.cmd("filetype indent off")
+
 -- OPTIONS
 
 -- disable predefined indentation rules
-vim.cmd("filetype indent off")
 opt.tabstop = 4
 opt.softtabstop = 4
 opt.shiftwidth = 4
@@ -34,3 +36,4 @@ opt.guicursor = "a:block"
 opt.numberwidth = 1
 
 vim.g.netrw_banner = 0
+vim.api.nvim_set_hl(0, "Normal", { bg = "none" })

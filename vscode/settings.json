@@ -19,7 +19,6 @@
     "workbench.iconTheme": null,
     "editor.scrollbar.horizontal": "hidden",
     "workbench.editor.empty.hint": "hidden",
-    "editor.fontSize": 11,
     "workbench.sideBar.location": "right",
     "editor.fontFamily": "JetBrains Mono",
     "workbench.statusBar.visible": false,
@@ -33,4 +32,10 @@
     "editor.lightbulb.enabled": "off",
     "editor.lineNumbers": "relative",
     "window.customTitleBarVisibility": "never",
+    "files.trimTrailingWhitespace": true,
+    //"vscode-neovim.compositeKeys": {
+    //    "gf": {
+    //        "command": "editor.action.openLink",
+    //    },
+    //},
 }

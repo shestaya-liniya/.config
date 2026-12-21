@@ -1,2 +1,6 @@
 require("options")
 require("remaps")
+require("snippets")
+require("usercommands")
+require("templates")
+require("lazy.init")

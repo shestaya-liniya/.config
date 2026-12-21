@@ -15,12 +15,6 @@ end)
 --	vim.lsp.buf.format({ bufnr = 0 })
 --end, { desc = "Lint" })
 
--- macos default mappings (emacs)
-vim.keymap.set("i", "<C-b>", "<Left>")
-vim.keymap.set("i", "<C-f>", "<Right>")
-vim.keymap.set("i", "<C-p>", "<Up>")
-vim.keymap.set("i", "<C-n>", "<Down>")
-
 -- LSP
 vim.keymap.set("n", "gd", vim.lsp.buf.definition)
 vim.keymap.set("n", "gD", vim.lsp.buf.declaration)

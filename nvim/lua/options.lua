@@ -1,11 +1,9 @@
 local opt = vim.opt
 
--- disable predefined indentation rules
-vim.cmd("filetype indent off")
-
 -- OPTIONS
 
 -- disable predefined indentation rules
+vim.cmd("filetype indent off")
 opt.tabstop = 4
 opt.softtabstop = 4
 opt.shiftwidth = 4
